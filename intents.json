@@ -1,0 +1,28 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey"],
+      "responses": ["Hi! I can help you with recipes 😊", "Hello! What would you like to cook?"]
+    },
+    {
+      "tag": "pasta",
+      "patterns": ["How to make pasta", "pasta recipe", "tell me pasta recipe"],
+      "responses": [
+        "🍝 Pasta Recipe:\nIngredients: pasta, tomato sauce, garlic\nSteps: Boil pasta, cook sauce, mix together.\nTime: 20 mins"
+      ]
+    },
+    {
+      "tag": "maggi",
+      "patterns": ["how to make maggi", "maggi recipe"],
+      "responses": [
+        "🍜 Maggi Recipe:\nIngredients: maggi noodles, water, masala\nSteps: Boil water, add noodles and masala, cook for 2 mins.\nTime: 5 mins"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you"],
+      "responses": ["Goodbye! Happy cooking 👩🍳"]
+    }
+  ]
+}
